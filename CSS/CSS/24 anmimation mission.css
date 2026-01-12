@@ -1,0 +1,33 @@
+div{
+    width: 100px;
+    height: 100px;
+    background-color:red ;
+    animation: mysecondamination 5s 10;
+    /* position: relative; */
+
+}
+
+@keyframes mysecondamination {
+    0%{
+        transform: translate(0px, 0px );
+    }
+    25%{
+        transform: translate(100px, 0px );
+        opacity: 0.2;
+        
+    }
+    50%{
+        transform: translate(200px, 0px );
+    }
+    75%{
+        transform: translate(100px, 0px );
+        opacity: 0.2;
+        transform:rotate(250deg);
+        transform:skew(200deg,100deg);
+    }
+    100%{
+        transform: translate(0px, 0px );
+        transform:rotate(250deg);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>레이블과 input요소를 연결</title>
+</head>
+<body>
+    <h3>label태그는 input요소를 위한 레이블을 정의한다.</h3>
+    <p> 
+        &lt;lable&gt;태그의 속성for를 사용하면 레이블과 &lt;input&gt;요소를
+        서로연결할 수 있다. 마우스로 &lt;lable&gt;을 클릭해도 &lt;input&gt;요소를
+        클릭한 것과 같은 효과를 낸다.
+    </p>
+    <form action="#">
+        <p>
+            <label for="male">남성</label>
+            <input type="radio" name="gender" value="male" id="male"> 
+            <label for="female">여성</label>
+            <input type="radio" name="gender" value="female" id="female"> 
+        </p>
+        <input type="submit" value="제출">
+    </form>
+
+</body>
+</html>

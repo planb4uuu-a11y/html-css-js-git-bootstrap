@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        x=10;
+        y=20;
+
+        document.write(x+y +"<br>");
+        document.write(x-y+"<br>");
+        document.write(x*y+"<br>");
+        document.write(x/y+"<br>");
+
+        document.write(x%y+"<br>");
+    </script>
+    <h2>x++와 ++x의 차이: x를 찍고 다음줄에 1을 증가시켜서 나온다.</h2>
+    <script>
+        var x;
+        x=10;
+        document.write(++x+"<br>");
+        x=10;
+        document.write(x++ +"<br>");
+        document.write(x++ +"<br>");
+        document.write(x++ +"<br>");
+    </script>
+    <h2>++, --예제 </h2>
+    <script>
+        var num1=10;
+        var num2=20;
+        var result;
+
+        num1--;
+        document.write(num1,"<br>");
+
+        num1++;
+        document.write(num1,"<br>");
+
+        result=num2++;
+        document.write(result,"<br>");
+                
+        result=++num2;
+        document.write(result,"<br>");
+              
+
+    </script>
+
+    <h2>복합대입연산자 num1이 계속 바뀌고 있기때문</h2>
+    <script>
+        var num1=10;
+        var num2=3;
+
+        num1+=num2;
+        document.write(num1,"<br>");
+
+        num1-=num2;
+        document.write(num1,"<br>");
+
+        num1*=num2;
+        document.write(num1,"<br>");
+
+        num1%=num2;
+        document.write(num1,"<br>");
+    </script>
+<h3> 연산자 더했을때</h3>
+    <script>
+        var t1="학교종이";
+        var t2="땡땡땡"
+        var t3=8282;
+        var t4="어서 모이자";
+        var t5=9292;
+        var result;
+        var result1;
+
+        result=t1+t2+t3+t4;
+        result1=t3+t5;
+        document.write(result,typeof result,"<br>");
+        document.write(result1, typeof result1,"<br>");
+
+    </script>
+<h3>비교 연산자 ==과 === 숫자10과 문자"10" 비교</h3>
+
+<script>
+    var x=10;
+    var y=20;
+
+    document.write(x>y,"<br>");
+    document.write(x<y,"<br>");
+    document.write(x==y,"<br>");
+    document.write(x!=y,"<br>");
+    y="10";
+
+    document.write(x==y,"<br>");
+    document.write(x!=y,"<br>");
+    document.write(x===y,"<br>");
+
+</script>
+
+<script>
+    var x=3;
+    var y=4;
+
+    document.write(x==3&&y==7,"<br>");
+    document.write((x==3)||alert(y==4));
+</script>
+<h3>have fun</h3>
+
+<script>
+    function cal(){
+        var x1=document.getElementById("x").value;
+        var y1=document.getElementById("y").value;
+        var sum1;
+        sum1=parseInt(x1)+parseInt(y1);
+        document.getElementById("sum").value=sum1;
+    }
+</script>
+
+<form>
+    x값을넣으세요: <input type="text" id="x"><br>
+    y값을넣으세요: <input type="text" id="y"><br>
+    합계:<input type="text" id="sum"><br>
+    <input type="button" value="합계" onclick="cal()">
+</form>
+    
+</body>
+</html>

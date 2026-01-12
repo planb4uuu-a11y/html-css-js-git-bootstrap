@@ -1,0 +1,11 @@
+body{
+    background: url(../images/missionbackground.png);
+    background-repeat: no-repeat;    
+    background-color: green;
+}
+
+.box{
+    border: 6px dotted red;
+    background-color: yellow;
+    margin-left: 200px;
+}

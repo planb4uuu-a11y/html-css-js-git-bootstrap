@@ -1,0 +1,92 @@
+!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>폼요소선택자2</title>
+</head>
+<body>
+    <h2>공백 검증</h2>
+    이름:<input type='text' id='user'>
+    <input type='button'
+        onclick="checkNotEmpty(document.getElementById('user').value)"
+        value='확인'
+    >
+    <script>
+        function checkNotEmpty(field) {
+            if(field.length == 0) {
+                alert("필드가 비어있네요!");
+                field.focus();
+                return false;
+            }
+        return true;
+    }
+    </script>
+    <form action="#">
+        이름(6-8 문자): <input type='text' id='name'>
+        <input type='button'
+            onclick="checkLength(document.getElementById('name'), 6, 8)"
+            value='확인'>
+    </form>
+    <script>
+        function checkLength(elem, min, max){
+            var s = elem.value;
+            if(s.length >= min && s.length <= max){
+                return true;
+            } else {
+                alert(min + " 문자와 " + max + " 문자 사이로 입력해주세요!");
+                elem.focus();
+                return false;
+            }
+        }
+    </script>
+    <form>
+       전화번호(-없이 입력): <input type="text" id="phone" value="">
+       <input type="button"
+       onclick="checkNumeric(document.getElementById('phone'),'숫자만 입력하세요')"
+       value="확인">
+
+    </form>
+    <script>
+        function checkNumeric(elem, msg){
+            var exp=/^[0-9]+$/
+            if(elem.value.match(exp)){
+                return true                
+            }else{
+                alert(msg);
+                elem.focus();
+                return false;
+            }
+        }
+    </script>
+
+    <form action="#">
+        과일선택 <select id="fruits" class="required">
+            <option value="0">선택하세요</option>
+            <option value="2">사과</option>
+            <option value="3">배</option>
+            <option value="4">바나나</option>
+        </select>
+        <input type="button"
+        onclick="checkSelection(document.getElementById('fruits'), '하나를 선택하여야 합니다')"
+        value="확인">
+
+        <script>
+            function checkSelection(){
+                if(document.getElementById('fruits').value==0)
+                alert("하나를 선택해야합니다")
+            }
+        </script>
+
+    </form>
+</body>
+</html>
+
+    
+
+
+
+
+
+    
+</body>
+</html>

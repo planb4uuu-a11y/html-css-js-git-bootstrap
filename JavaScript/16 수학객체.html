@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>수학객체</title>
+</head>
+<body>
+    <h2>Math</h2>
+    <script>
+      
+    document.write("<h2>Math 객체 기본 메서드 사용법</h2>");
+    
+    var maxNum = Math.max(50,60,70);
+    document.write("최대값:"+ maxNum+ "<br>");
+
+    var minNum= Math.min(50,60,70);
+    document.write("최소값:"+ minNum+ "<br>");
+      
+    </script>
+
+    <script>
+        var roundNum=Math.round(7.5);
+        document.write(roundNum);
+
+        var ceilNum=Math.ceil(7.5);
+        document.write(ceilNum);
+
+        var absNum=Math.abs(-7);
+        document.write(absNum+"<br>");
+
+        //120~150까지의 난수발생
+
+    var randomNum=Math.floor(Math.random()*5);
+    document.write(randomNum);
+    </script>
+
+    <h2>이미지바꾸기</h2>
+
+    <img src="./images/car1.jpg" id="carcolor1" alt="">
+    <button onclick="imgchange();">이미지 교체하기</button>
+    <input type="text">
+    
+    <script>
+        function imgchange(){
+           
+            var imgNum=Math.floor(Math.random()*4)+1;
+            document.getElementById('carcolor1').src="./images/car"+imgNum+".jpg";
+                       
+        }         
+    </script>
+
+    <img src="./images/car1.jpg" id=carNum alt="">
+    <button onclick="imageColorChange()">이미지교체하기</button>
+   
+
+    <script>
+      function imageColorChange(){
+        var imgNum2=Math.floor(Math.random()*4)+1;
+        document.getElementById('carNum').src="./images/car"+imgNum2+".jpg";
+    }  
+    </script>
+    
+
+    
+    
+</body>
+</html>

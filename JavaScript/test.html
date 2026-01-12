@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Document</title>
+</head>
+<body>
+<h2>계산기예제2</h2>
+
+    <style>
+        input[type="button"] {
+            width: 60px;
+            height: 60px;
+            font-size: 20px;
+            margin: 5px;
+        }
+        #display {
+            width: 260px;
+            height: 50px;
+            font-size: 28px;
+            text-align: right;
+            padding-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<form action="#">
+    <input type="text" id="display" value="0" readonly><br><br>
+    
+    <input type="button" value="7" onclick="add('7')">
+    <input type="button" value="8" onclick="add('8')">
+    <input type="button" value="9" onclick="add('9')">
+    <input type="button" value="÷" onclick="add('/')"><br>
+    
+    <input type="button" value="4" onclick="add('4')">
+    <input type="button" value="5" onclick="add('5')">
+    <input type="button" value="6" onclick="add('6')">
+    <input type="button" value="×" onclick="add('*')"><br>
+    
+    <input type="button" value="1" onclick="add('1')">
+    <input type="button" value="2" onclick="add('2')">
+    <input type="button" value="3" onclick="add('3')">
+    <input type="button" value="−" onclick="add('-')"><br>
+    
+    <input type="button" value="0" onclick="add('0')">
+    <input type="button" value="C" onclick="clearDisplay()">
+    <input type="button" value="+" onclick="add('+')">
+    <input type="button" value="=" onclick="compute()">
+</form>
+
+<script>
+    let num1 = "";       
+    let num2 = "";       
+    let operator = "";   
+    let isSecond = false; 
+
+    function add(char) {
+        const display = document.getElementById('display');
+
+        // 연산자 입력
+        if (char === '+' || char === '-' || char === '*' || char === '/') {
+            if (num1 === "") return; // 숫자 없이 연산자 누르면 무시
+            operator = char;
+            isSecond = true;
+            return;
+        }
+
+        // 숫자 입력
+        if (!isSecond) {
+            // 첫 번째 숫자
+            if (num1 === "0") num1 = char;
+            else num1 += char;
+            display.value = num1;
+        } else {
+            // 두 번째 숫자
+            if (num2 === "0") num2 = char;
+            else num2 += char;
+            display.value = num2;
+        }
+    }
+
+    function compute() {
+        const display = document.getElementById('display');
+
+        if (num1 === "" || num2 === "" || operator === "") {
+            return;
+        }
+
+        const a = Number(num1);
+        const b = Number(num2);
+        let result = 0;
+
+        if (operator === '+') result = a + b;
+        else if (operator === '-') result = a - b;
+        else if (operator === '*') result = a * b;
+        else if (operator === '/') {
+            if (b === 0) {
+                alert("0으로 나눌 수 없습니다!");
+                clearDisplay();
+                return;
+            }
+            result = a / b;
+        }
+
+        display.value = result;
+
+        // 연속 계산 준비
+        num1 = result.toString();
+        num2 = "";
+        operator = "";
+        isSecond = false;
+    }
+
+    // 여기만 제대로 고쳤어요!
+    function clearDisplay() {
+        num1 = "";          // 첫 번째 숫자 완전 삭제
+        num2 = "";          // 두 번째 숫자 완전 삭제
+        operator = "";      // 연산자 삭제
+        isSecond = false;   // 상태 초기화
+        document.getElementById('display').value = "0";  // 화면도 0으로
+    }
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script>
+        // var x;
+        // x="Hello";
+        // alart(x);
+
+        // var box;
+        // box=100;
+        // box=30;
+        // document.write(box);
+    </script> -->
+    <h3>변수 선언, 전역/지역/블록</h3>
+    <script>
+        let x;
+        // document.write
+        function f(){
+            let y;
+            x=10;
+            y=20;
+            z=30;
+            if (y==20){
+                let b=40;
+                b++;
+                document.write("if블록 내 블록변수 b="+b+"<br>");     
+            }
+            document.write("함수 f() 내 지역변수 y="+y+"<br>");
+            
+        }
+        f();
+        document.write("전역변수 x="+x+"<br>");           
+        document.write("전역변수 z="+z+"<br>");
+    </script>
+
+    
+</body>
+</html>

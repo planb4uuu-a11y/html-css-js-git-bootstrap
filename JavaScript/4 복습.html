@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script src="./js/second.js"></script> -->
+   
+</head>
+<body>
+   <button onclick="alert('반갑습니다.')" type="button">버튼을 누르세요</button>
+   <h3>변수에는 하나의 값만 넣을수 있습니다.</h3>
+   <script>
+        var box;
+        box=100;
+        box=200;
+        document.write(box);
+   </script>
+   <h3>중요예제</h3>
+   <script>
+    let x;
+    function f() {
+        let y;
+        x=10;
+        y=20;
+        z=30;
+        if(y==20){
+            let b=40;
+            b++;
+            document.write("if블록 내 블록변수 b="+b+"<br>");
+            document.write("함수 f()내 지역변수 y="+y+"<br>")
+        }
+    }
+    document.write("f의 자료형="+ typeof f+"<br>");
+    f();
+    document.write("전역변수 x="+x+"<br>");
+    document.write("전역변수 z="+z+"<br>");
+
+    document.write("<h3> 블록변수b는 블록밖에서는 불러올수 없음. 소멸되었음.</h3>")
+    document.write("if블록 내 블록변수 b="+b+"<br>");
+    
+   </script>
+   <h3>자료형</h3>
+   <script>
+    var s;
+    s=100;
+    document.write(s+ " type:"+typeof s +"<br>");
+    s="홍길동";
+    document.write(s+ " type:"+typeof s+ "<br>");
+    s=(20>10);
+    document.write(s+ " type:"+typeof s+"<br>");
+    s=(20<20);
+
+    document.write(s+ " type:"+typeof s+"<br>");
+    s=null;
+    document.write(s+" type:"+typeof s+"<br>");
+    // var s;
+    // document.write(s+" type:"+typeof s+"<br>");
+   
+    var person;
+    document.write(person+" type:"+typeof person+"<br>");   
+   </script>
+   <h3>객체형</h3>
+   <script>
+    var myCar={model:"blue", color:"red", hp:100};
+        document.write("model="+myCar.model+" type="+typeof myCar.model+"<br>" ,
+        "color= "+ myCar.color+ " type="+ typeof myCar.color+"<br>", 
+        "hp= "+myCar.hp +" type=" +typeof myCar.hp+"<br>");
+    
+    function ob(){
+        if (myCar.model=="bluee"){
+            document.write("객체 재미있다.")
+        }else {
+            document.write("else도 해봤지");
+            }
+        }
+    
+    ob();
+    
+   </script>
+
+   
+
+    
+</body>
+</html>

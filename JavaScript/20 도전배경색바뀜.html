@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+   
+    <title>배경색바뀌는시계</title>
+</head>
+<body>
+    <p id="time"></p>
+    <script>
+        function bg(){
+            var Now=new Date();
+            switch (Now.getSeconds()%2){
+                case 0:document.bgColor="yellow";break;
+                case 1:document.bgColor="lightgreen";break;
+            }
+            var s="현재시간"+Now.getHours()+"시"+Now.getMinutes()
+            document.getElementById("time").innerHTML=s;
+            setTimeout('bg();', 1000);
+        }
+        bg();
+    </script>
+   
+
+   
+   
+    
+  
+
+    
+</body>
+</html>

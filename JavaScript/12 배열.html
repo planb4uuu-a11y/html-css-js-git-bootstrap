@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>배열</title>
+</head>
+<body>
+    <script>
+        //Array객체로 배열 생성1 
+        var i;
+        // var fruits = new Array();
+        // fruits[0] = "apple";
+        // fruits[1] = "Banana";
+        // fruits[2] = "Orange";
+        // fruits[3] = "strawberry";
+
+        //리터럴로 배열 생성
+        // var fruits = ["apple", "Banana", "Orange", "strawberry"]
+
+        //Array객체로 배열 생성2
+        var fruits = new Array("apple", "Banana", "Orange", "strawberry")
+
+        document.write("자료의 수 : " + fruits.length + "<br>")
+
+        for(i=0; i<fruits.length; i++){
+            document.write(fruits[i] + "<br>")
+        }
+    </script>
+    <h2>연관 배열</h2>
+    <p>연관배열은 키(key)를 이용해 값을 저장하였다가 다시 추출할 수 있다</p>
+    <script>
+        var fruits = new Array();
+        fruits['a'] = '사과';
+        fruits['b'] = '포도';
+
+        document.write(fruits['a'] + "<br>");
+        document.write(fruits['b'] + "<br>");
+    </script>
+</body>
+</html>

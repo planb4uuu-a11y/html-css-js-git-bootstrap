@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font:12px arial, 굴림;
+    margin: 20px;
+}
+.ani-p{
+    width:140px;
+    height: 120px;
+    padding: 10px;
+    background-color: red;
+    color: white;
+    animation: myfirstAnimation 5s infinite;
+
+    
+}
+@keyframes myfirstAnimation{
+    0%{
+        background-color: red;
+        width: 140px;
+        height: 120px;
+    }
+    25%{
+        background-color: rgb(49, 84, 180);
+        width: 450px;
+        height: 120px;
+
+    }
+    50%{
+        background-color: rgb(189, 38, 128);
+        width: 450px;
+        height: 180px;
+
+    }
+    75%{
+        background-color: rgb(56, 176, 52);
+        width: 140px;
+        height: 180px;
+
+    }
+    100%{
+        background-color: red;
+        width: 140px;
+        height: 120px;
+
+    }
+
+}

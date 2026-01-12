@@ -1,0 +1,35 @@
+#one{
+    width:200px;
+    left: 30px;
+    height:50px;
+    background-color: aqua;
+}
+#container{
+    position:relative;
+    background-color: violet;
+    width:500px;
+    height: 50px;
+    left:30px;
+    top:20px;
+}
+#two{
+    position: absolute;
+    left: 30px;
+    top:30px;
+    width:200px;
+    height:50px;
+    background-color: yellow;
+}
+#three{
+    width:200px;
+    height:50px;
+    background-color: greenyellow;
+    position:fixed;
+    top: 0px;
+    right:0px;
+}
+.four{
+    width:200px;
+    height: 50px;
+    background-color: cadetblue;
+}

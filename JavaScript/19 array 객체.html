@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Array 객체</title>
+</head>
+<body>
+    <h2>concat예제</h2>
+
+    <script>
+        var x=[1,2,3];
+        var y=[4,5,6];
+        var joined=x.concat(y);
+
+        document.write(x+'<br>');
+        document.write(joined);
+    </script>
+<br>
+
+    <script>
+        var fruits=["apple","banana","grape"];
+        document.write("banana index ="+fruits.indexOf("banana"));
+    </script>
+
+    <br>
+
+    <script>
+        var number=[1,2,3,4,5];
+        number.push(6,7);
+        document.write(number+"<br>");
+
+        var item=number.pop();
+        document.write(item+"<br>");
+        document.write(number+"<br>");
+
+    </script>
+<br>
+<!-- //먼저들어온게 먼저나감. 음식순서 -->
+    <script>
+        var numbers=[1,2,3,4,5,6,7,8,9];
+        var shift=numbers.shift();
+        document.write(numbers+"<br>");
+        var unshift=numbers.unshift(13);
+        document.write(numbers+"<br>");
+        document.write(unshift);
+
+    </script>
+
+    <br>
+
+    <script>
+        var myArray=[10,7,23,99,169,11,1];
+        myArray.sort(function (a,b){return b-a});
+        document.write(myArray);
+      
+    </script>
+<br>
+    <script>
+        var numbers=[1,2,3,4,5,6,7,8,9,10];
+        var newArray=numbers.slice(5);
+        document.write(newArray);
+    </script>
+
+    <br>
+    <script>
+        var numbers=[1,2,3,4,5,6,7,8,9,10];
+        var newArray=numbers.slice(-3);
+        document.write(newArray);
+    </script>
+
+    <br>
+    <script>
+        var numbers=[1,2,3,4,5,6,7,8,9,10];
+        var newArray=numbers.slice(2,4);
+        document.write(newArray);
+    </script>
+
+    <br>
+    <script>
+        var numbers=[1,2,3,4,5,6,7,8,9,10];
+        var newArray=numbers.slice(2,-2);
+        document.write(newArray);
+    </script>
+
+    <br>
+    <script>
+        var fruits=["apple","banana","peach"]
+        var s=fruits.join("+");
+        document.write(s+"<br>");
+    </script>
+
+    var randomNum=Math.floor(Math.random()*31)+120;
+    document.write(randomNum);
+    
+</body>
+</html>

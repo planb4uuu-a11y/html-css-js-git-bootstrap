@@ -1,0 +1,104 @@
+.align1 {
+    width: 600px;
+    text-align: right;
+    border: 1px solid red;
+}
+
+.align2 {
+    width: 600px;
+    text-align: justify;
+    border: 1px solid green;
+}
+
+.align3 {
+    text-align: right;
+    width: 600px;
+    border: 1px solid yellowgreen;
+}
+
+/* vertical-align */
+p>img {
+    vertical-align: middle;
+}
+
+td {
+    width: 200px;
+    height: 200px;
+}
+
+table td:nth-child(1) {
+    vertical-align: top;
+    text-align: center;
+}
+
+table td:nth-child(2) {
+    vertical-align: bottom;
+}
+
+/* 들여쓰기 */
+.indent {
+    text-indent: 20px;
+}
+
+/* 텍스트변환 */
+.transform>p:nth-child(1)>span {
+    text-transform: uppercase;
+}
+
+.transform>p:nth-child(2)>span {
+    text-transform: lowercase;
+}
+
+.transform>p:nth-child(3)>span {
+    text-transform: capitalize;
+}
+
+/* 텍스트 장식 */
+.decoration>p:nth-child(1) {
+    text-decoration: underline;
+}
+
+.decoration>p:nth-child(2) {
+    text-decoration: overline;
+}
+
+.decoration>p:nth-child(3) {
+    text-decoration: line-through;
+}
+
+.decoration>p:nth-child(4)>a {
+    text-decoration: none;
+}
+
+/* 자간 */
+.spacing>li:nth-child(1) {
+    letter-spacing: -5px;
+}
+
+.spacing>li:nth-child(2) {
+    letter-spacing:10px;
+}
+
+/* 그림자 */
+.shadow1 {
+   font-size: 40px; 
+   /* text-shadow: 3px 5px 10px #000; */
+   /* 우측상단, 그림자 색 빨강 */
+   text-shadow: -3px -5px 5px #f00;
+
+}
+
+.shadow2 {
+    font-size:100px;
+	color:#990;
+	text-shadow:2px 2px #246,
+				4px 4px #357,
+				6px 6px #468,
+				8px 8px #579,
+				10px 10px #68a,
+				12px 12px #79b,
+				14px 14px #8ac;
+}
+
+
+

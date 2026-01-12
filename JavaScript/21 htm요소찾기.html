@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>html요소찾기</title>
+</head>
+<body>
+    <h1>id로 HTML요소찾기</h1>
+    <form name ="myform">
+        <input type="text" id="target" name="text1">
+        <input type="submit" value="제출" onclick="process()">
+    </form>
+    <script>
+        function process(){
+            //아이디로 찾기
+            // alert(document.getElementById("target").value)
+            //입력양식으로 찾기
+            // alert(document.myform.text1.value)
+        }
+    </script>
+    <h2>태그 이름으로 HTML요소찾기</h2>
+    <ul>
+        <li>List item 1</li>
+        <li>List item 2</li>
+        <li>List item 3</li>
+        <li>List item 4</li>
+        <li>List item 5</li>
+    </ul>
+    <!-- <script>
+        var list = document.getElementsByTagName('ul')[0];
+        var allitems = list.getElementsByTagName("li");
+
+        document.write (list);
+        document.write (allitems)
+
+        for (var i=0; i<allitems.length; i++){
+            alert(allitems[i].firstChild.data)
+        }
+
+    </script> -->
+
+    <h2>요소변경</h2>
+    <div id="div">여기가 div로 선언되었습니다.</div>
+    <a href="#" onclick="get()">div요소 내용 출력하기</a><br>
+
+    <a href="#" onclick="set('변경되었습니다')">div요소 내용 변경</a>
+
+    <script>
+
+        function get(){
+            alert(document.getElementById("div").innerHTML)
+        }
+
+        function set(v){
+
+            document.getElementById("div").innerHTML=v;
+        }
+    </script>
+
+    <h2>요소의 스타일변경하기</h2>
+    <img src="./images/car1.jpg" onclick="changeImg1()" alt="changeImag" id="car1">
+    
+
+    <script>
+            var num=0;
+             
+        function changeImg1(){
+            num ++; 
+            if (num%2==0){
+                document.getElementById("car1").src="./images/car2.jpg"
+            }else{
+                document.getElementById("car1").src="./images/car1.jpg"
+            }
+            
+            
+        }
+    </script>
+
+    <h2>요소의 스타일변경하기</h2>
+
+    <p id="chageColor">글자색을 바꾸어보세요</p>
+    <input type="button" onclick="changeLetterColor()" value="click">
+
+    <script>
+
+       
+        
+        function changeLetterColor(){               
+           
+           
+                document.getElementById("chageColor").style.color="red";  
+                document.getElementById("chageColor").style.fontStyle="italic"   
+                document.getElementById("chageColor").style.fontSize="50px"              
+
+        }
+    </script>
+
+    <h3>버튼을 클릭하면 요소가 사라짐</h3>
+    <h3 id="heading">이것을 헤딩입니다.</h3>
+    <input type="button" value="요소숨김" onclick="function1()">
+    <input type="button" value="요소표시" onclick="function2()">
+
+    <script>
+        
+        function function1(){
+             document.getElementById("heading").style.visibility="hidden" 
+        }
+        function function2(){
+          document.getElementById("heading").style.visibility="visible"  
+        }
+  
+        
+    </script>
+
+
+</body>
+</html>
+

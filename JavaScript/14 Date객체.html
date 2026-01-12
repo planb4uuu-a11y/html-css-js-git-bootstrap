@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Date 객체</title>
+</head>
+<body>
+   
+    <div id='clock2'></div>
+    <script>
+        function setClock(){
+            var now=new Date();
+            var s = now.getHours()+':'+('0'+now.getMinutes()).slice(-2)+':'+('0'+now.getSeconds().slice(-2));
+            document.getElementById('clock2').innerHTML=s;
+            setTimeout('setClock()', 1000);
+        }
+        setClock();
+    </script>
+
+<h1>예제</h1>
+
+    <script>
+        var d1 = new Date(2025, 11, 30, 11,13,0);
+        var d2 = new Date("December 30, 2025, 11:13:00");
+        document.write(d1+"<br>");
+        document.write(d2+"<br>");
+    </script>
+    <script>
+        var today=new Date();
+        document.write(today.toDateString()+"<br>");
+        document.write(today.toISOString()+"<br>");
+        document.write(today.toJSON()+"<br>");
+        document.write(today.toLocaleDateString()+"<br>");
+        document.write(today.toLocaleTimeString()+"<br>");
+        document.write(today.toLocaleString()+"<br>");
+        document.write(today.toString()+"<br>");
+        document.write(today.toTimeString()+"<br>");
+        document.write(today.toUTCString()+"<br>");
+    </script>
+    <h2>현재 날짜/시간 정보</h2>
+    <script>
+        document.write("<h1>현재 날짜/시간정보</h1>")
+        var today=new Date();
+        document.write(today+"<br>");
+
+        var nowMonth=today.getMonth()+1;
+        document.write(nowMonth+"월"+"<br>");
+        
+        var nowDate=today.getDate();
+        document.write(nowDate+"<br>");
+
+        var nowDay=today.getDay();
+        switch(nowDay){
+            case 0:document.write("일요일"+"<br>");
+            break;
+            case 1:document.write("월요일"+"<br>");
+            break;
+            case 2:document.write("화요일"+"<br>");
+            break;
+            case 3:document.write("수요일"+"<br>");
+            break;
+            case 4:document.write("목요일"+"<br>");
+            break;
+            case 5:document.write("금요일"+"<br>");
+            break;
+            default:document.write("토요일"+"<br>");
+
+        }
+        document.write(nowDay);   
+        
+        var nowHours = today.getHours();
+			document.write(nowHours+"시 ");
+			var nowMinutes = today.getMinutes();
+			document.write(nowMinutes+"분 ");
+			var nowSeconds = today.getSeconds();
+			document.write(nowSeconds+"초 ");
+			document.write("<h3>1970년 1월 1일 이후 경과 시간을 밀리초로 제공</h3>");
+			var nowTime=today.getTime();
+            document.write(nowTime+"밀리초");
+            document.write("<h3>날짜바꾸기</h3>");
+            today.setMonth(1);
+            document.write(today+"<br>");
+            today.setDate(25);
+            document.write(today+"<br>");
+             
+    </script>
+
+
+    <h2>구입날짜</h2>    
+    <script>        
+        function checkDate() {
+
+            var s = document.getElementById("pdate").value;
+            var pdate = new Date(s);
+            var today = new Date();
+            var diff = today.getTime() - pdate.getTime();
+            var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+            if (days > 30) {
+                alert("교환 기한이 지났습니다.");
+            }
+        }
+    
+    </script>
+    <input type="date" id="pdate">
+    <button onclick="checkDate()">검사</button>   
+
+<div id='remaining'></div>
+<script>
+    function datesUntilNewYear() {
+        var now = new Date();
+        var newYear = new Date('January 1, ' + (now.getFullYear() + 1));
+        var diff = newYear - now;
+        var milliseconds1 = (diff % 1000);
+		milliseconds = milliseconds1.toFixed(2)
+        diff = diff / 1000;
+        var seconds = Math.floor(diff % 60);
+        diff = diff / 60;
+        var minutes = Math.floor(diff % 60);
+        diff = diff / 60;
+        var hours = Math.floor(diff % 24);
+        diff = diff / 24;
+        var days = Math.floor(diff);
+
+        var outStr = '내년도 신정까지 ' + days + '일, ' + hours + '시간, ' + minutes;
+        outStr += '분, ' + seconds + '초' + ' 남았읍니다.';
+
+        document.getElementById('remaining').innerHTML = outStr;
+        // 1초가 지나면 다시 함수를 호출한다. 
+        setTimeout("datesUntilNewYear()", 1000);
+        
+    }
+
+    // 타이머를 시작한다. 
+    datesUntilNewYear();
+</script>
+
+
+</body>
+</html>

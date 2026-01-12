@@ -1,0 +1,42 @@
+div.box{
+    border:1px solid red;    
+    float:left;
+    width:50%;
+    box-sizing:border-box;    
+}
+*{
+    padding: 10px 10px;
+    }
+.clear{
+    clear:both;
+}
+
+#wrapper{
+    margin-top:200px;
+    width: 550px;
+    font:12px 굴림;
+}
+
+#wrapper{
+    text-align: justify;
+}
+
+.skate{
+    width: 180px;
+    background-color: bisque;
+    float:left;
+
+}
+.football{
+    width:290px;
+    background-color: aquamarine;
+    float:right;
+}
+
+
+
+.olympic{
+    clear:left;
+    background-color: chocolate;
+    
+}

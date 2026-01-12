@@ -1,0 +1,27 @@
+/* 색상 */
+.color>li {
+    margin-bottom: 10px;
+}
+
+.color>li:nth-child(1)>span {
+    background-color: yellow;
+    color: red;
+}
+
+.color>li:nth-child(2)>span {
+    background-color: #ffff00;
+    color: #ff0000;
+}
+
+.color>li:nth-child(3)>span {
+    background-color: rgb(255,255,0);
+    color: rgb(255,0,0);
+}
+
+.color>li:nth-child(4)>span {
+    background-color: rgba(255,255,0,0.5);
+}
+
+.color>li:nth-child(5)>span {
+    background-color: rgb(100%,100%,0%);
+}

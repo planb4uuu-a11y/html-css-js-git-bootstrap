@@ -1,0 +1,31 @@
+div{
+    width:100px;
+    height:100px;
+    position: absolute;
+}
+
+div:nth-child(1){
+    background-color: aqua;
+    top:0;
+    left:0;    
+}
+
+div:nth-child(2){
+    background-color: rgb(78, 141, 68);
+    top:30px;
+    left:30px;
+    z-index: 1;
+}
+ 
+
+div:nth-child(3){
+    background-color: rgb(82, 107, 107);
+    top:60px;
+    left:60px;
+   
+}
+
+img{
+    position: absolute;
+    z-index: -1;
+}

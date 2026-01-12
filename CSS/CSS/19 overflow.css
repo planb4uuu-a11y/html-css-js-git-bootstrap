@@ -1,0 +1,28 @@
+div{
+    width:200px;
+    height:200px;
+    border:1px solid red;
+    margin: 5px 5px;   
+    float:left;  
+
+}
+
+div:nth-child(3){
+    overflow: visible;
+}
+
+div:nth-child(4){
+    overflow: hidden;
+}
+
+div:nth-child(5){
+    overflow: auto;
+}
+
+div:nth-child(6){
+    overflow: scroll;
+}
+
+
+
+

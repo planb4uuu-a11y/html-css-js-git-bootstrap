@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>브라우져 객체</title>
+</head>
+<body>
+    <h2>새로운 윈도우 오픈예제</h2>
+    <input 
+    type="button" 
+    value="구글창열기" 
+    onclick="window.open('http://www.google.com', '_blank','width=300, height=300, top=300,left=500')">
+    <p>window.open("URL경로", "창이름", "옵션설정", replace);</p>
+
+    <h2>setTimeout()</h2>
+    <p>버튼을 누르면 3초후에 경고박스가 화면에 표시됩니다.</p>
+    <button onclick="show()">눌러보세요</button>
+    <script>
+        function show(){
+            setTimeout(function(){alert("3초후 나타나요")},3000)
+            
+        }
+        
+    </script>
+
+    <h2>setInterval("스크립트 실행문",시간간격)</h2>
+    <div id="target">
+        <p>This is a Text.</p>
+    </div>
+    <button onclick="changeColor()">실행</button>
+    <button onclick="stopTextColor()">중지</button>
+    
+
+    <script>
+
+        var id;
+
+        function changeColor(){
+            id = setInterval("flash()", 500)
+        }
+
+        function flash(){
+            var elem=document.getElementById("target")
+            elem.style.color = (elem.style.color =='red')?"blue":"red"
+
+            elem.style.backgroundColor = (elem.style.backgroundColor=="green")? "yellow":"green"
+        }
+
+
+        function stopTextColor(){
+            clearInterval(id)
+        }
+    </script>
+    
+</body>
+</html>

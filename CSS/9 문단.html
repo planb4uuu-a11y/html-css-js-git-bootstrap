@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>문단2</title>
+    <link rel="stylesheet" href="./CSS/9text.css">
+</head>
+<body>
+    <h2>자동줄바꿈: 영어, overflow-wrap:break-word</h2>
+    <p>영문을 띄어쓰기 없이 길게 입력하면 width값을 주어도 박스 밖으로 튀어 나오게 되는 데 이것을 가로 폭에 맞추어 적당히 잘라 다음 줄로 내려오도록 해줍니다.</p>
+    <p class="wrap">
+        매우 긴 단어가 있는 경우에 자동으로 잘라줍니다.
+        abcdefddfkdlfjqefjkasdjfeoifjdklf 
+    </p>
+    <br>
+    <h2>white-space</h2>
+    <p>텍스트의 공백과 줄바꿈의 처리방법을 지정하는 속성입니다.</p>
+    <ul class="space">
+        <li>텍스트의 공백과 줄바꿈의 처리방법을 지정하는 속성입니다. normal - 자동줄바꿈</li>
+        <li>텍스트의 공백과 줄바꿈의 처리방법을 지정하는 속성입니다. 
+            pre</li>
+        <li>텍스트의 공백과 줄바꿈의 처리방법을 지정하는 속성입니다. nowrap</li>
+    </ul>
+    
+    <hr>
+    <h2>text-overflow</h2>
+    <ul class="overflow">
+        <li>clip:overflow된 텍스트를 잘라냅니다.</li>
+        <li>ellipsis:overflow된 텍스트를 숨기고 두에 말줄임(...)표시를 나타냅니다.</li>
+        <li>주의할 점:text-overflow속성을 지정하려면 요소박스의 너비가 고정값으로 지정되어야 하고 줄바꿈이 되지 않도록 white-space속성값은 nowrap으로 지정해야 합니다.</li>
+    </ul>
+
+    <hr>
+    <h2>다단편집(multiple colume)</h2>
+    <ul>
+        <li>column-count: 컬럼수</li>
+        <li>colum-gap:각 단 사이의 간격 </li>
+        <li>clolum-rule: 단과 단 사이의구분선, 선모양, 두께를 지정합니다.</li>
+    </ul>
+    <div class="multiple">
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Commodi, fugiat magni optio qui alias enim rem. Quis amet consequuntur voluptates harum placeat molestiae earum et esse vel, maiores, facere assumenda aspernatur animi. Illum dolore itaque assumenda! Rem voluptates, tenetur magni repellendus voluptate exercitationem voluptatibus laborum et debitis cum aspernatur assumenda!
+
+    </div>
+
+
+
+    
+</body>
+</html>

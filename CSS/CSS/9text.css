@@ -1,0 +1,42 @@
+.wrap{
+    width: 150px;
+    border: 1px solid red;
+    overflow-wrap: break-word;
+}
+.space> li{
+    width: 150px;
+    border: 1px solid green;
+    margin-bottom: 10px;
+}
+
+.space>li:nth-child(2){
+    white-space: pre;
+}
+
+.space>li:nth-child(3){
+    white-space: nowrap;
+}
+
+.overflow>li{
+    width: 150px;
+    height: 20px;
+    border: 1px solid blue;
+    margin-bottom: 10px;
+}
+
+.overflow>li:nth-child(1){
+    text-overflow:clip;
+    overflow:hidden;
+}
+
+.overflow>li:nth-child(2), .overflow>li:nth-child(3){
+    white-space:nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    
+}
+.multiple{
+    column-count: 3;
+    column-gap: 20px;
+    column-rule: 2px dotted red;
+}

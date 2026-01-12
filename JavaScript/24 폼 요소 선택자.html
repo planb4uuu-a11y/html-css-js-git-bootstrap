@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>폼 요소 선택자</title>
+    <style>
+        #terms{width:400px;height: 50px;
+        overflow:auto;border:1px solid #bbb;}
+        form{width:550px;}
+    </style>
+</head>
+<body>
+    <form action="#" method="get" name="f1">
+        <fieldset>
+            <legend>폼요소1</legend>
+            <p>
+                <label for="user_pw1">비밀번호</label>
+                <input type="password" name="user_pw1" id="user_pw1">
+            </p>
+            <p>
+                <label for="user_pw2">비밀번호 확인</label>
+                <input type="text" namde="user_pw2" id="user_pw2">
+                <input type="submit" value="확인" >
+            </p>
+        </fieldset>
+    </form>
+
+    <form action="#"method="get" name="f2">
+        <fieldset>
+            <legend>폼요소</legend>
+            <div id="terms">
+                회사는 
+            </div>
+            <p>
+                <input type="checkbox" name="accept" id="accept">
+                <label for="accept">약관 동의합니다.</label>
+            </p>
+            <p>
+                <input type="checkbox"name="allChk" id="allChk">
+                <label for="allChk">전체선택</label><br>
+                <input type="checkbox"name="subject1" id="subject1" value="s1">
+                <label for="subject1">과목1</label><br>
+                <input type="checkbox"name="subject2" id="subject2" value="s2">
+                <label for="subject2">과목2</label><br>
+                <input type="checkbox"name="subject3" id="subject3" value="s2">
+                <label for="subject3">과목3</label><br>
+            </p>
+            <p>
+                <input type="submit" value="등록완료" id="agree">
+                <input type="reset" value="등록취소">
+            </p>
+        </fieldset>
+
+       <script>
+     
+       
+            document.f1.onsubmit=function(e){
+                var D=document.getElementById("user_pw1");
+                var F=document.getElementById("user_pw2");
+                document.getElementById("user_pw2").value = D.value;
+                document.getElementById("user_pw2").disabled=true;        
+
+                return false;
+
+                // var pw1 =document.f1.user_pw1;
+                // var pw2 =document.f1.user_pw2;
+                
+                // pw2.value=pw1.value;
+                // pw2.disabled=true;
+                // return false;               
+            }    
+        
+
+       </script>      
+
+       <script>
+            document.f2.allChk.onclick=function(e){
+                
+                var sub1=document.f2.allChk.checked;
+                if (sub1==true){
+                    document.f2.subject1.checked=true;
+                    document.f2.subject2.checked=true;
+                    document.f2.subject3.checked=true;  
+                }else{
+                    document.f2.subject1.checked=false;
+                    document.f2.subject2.checked=false;
+                    document.f2.subject3.checked=false;
+                }
+
+                // if (this.checked){
+                //     document.f2.subject1.checked=true;
+                //     document.f2.subject2.checked=true;
+                //     document.f2.subject3.checked=true;  
+                // }else{
+                //     document.f2.subject1.checked=false;
+                //     document.f2.subject2.checked=false;
+                //     document.f2.subject3.checked=false;
+                // }
+     
+                }
+       </script>
+
+       <script>
+            document.f2.onsubmit=function(){
+                var agree1=document.f2.accept.checked;
+                if (agree1==false){
+                   alert("약관 동의합니다를 선택해 주세요")  
+                   act.focus();
+                   return false;                
+                }
+            }
+       </script>
+        
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>문자객체</title>
+</head>
+<body>
+    아이디:<input type="text" id="id" size="10">
+    <button onclick="checkID()">검사</button>
+    <script>
+        function checkID(){
+            var s=document.getElementById("id").value;
+            if (s.length<6){
+                alert("아이디는 6글자 이상이여야 합니다");
+            }
+          
+        }  
+        
+    </script>
+
+    <script>
+        var t='asBsder';
+        var result1 = t.toUpperCase();
+        var result2 = t.toLowerCase();
+        document.write(result1+'<br>');
+        document.write(result2);
+    </script>
+
+    <script>
+        var s1="누구에게나 친구는";
+        var s2="어느 누구에게도 친구가 아니다";
+
+        s3= s1.concat(s2)
+        document.write(s3+'<br>');
+    </script>
+
+    <script>
+        var s="자바스크립트에 오신 것을 환영합니다.";
+        var t="호랑나비 흰나비";
+        var n=s.indexOf("환");
+        document.write(n+"<br>")
+
+        var m=s.indexOf("우")
+        document.write(m,'<br>');
+
+        var o=t.lastIndexOf("나");
+        document.write(o+'<br>');
+    </script>
+
+    <script>
+        var str="Like father, like son"
+        result=str.match('like');
+        document.write(result,"<br>");
+        result=str.match(/like/ig);
+        document.write(result);
+    </script>
+
+    <div id="box"></div>
+    <script>
+        var s="인너HTML"
+        document.getElementById("box").innerHTML=s;
+    </script>
+
+    <script>
+        s="이젠IT학원 학생입니다.";
+        document.write(s+'<br>')
+        result=s.replace("이젠","사람");
+        document.write(result);
+    </script>
+<br>
+    <script>
+        s="one-two-three-four-five";
+        array=s.split('-')
+        for(i=0; i<array.length; i++){
+            document.write(i+'-'+array[i]+'<br>');
+        }
+    </script>
+<input type="text" id="username" value="홍길동">
+    <script>
+        
+
+       let name = document.getElementById("username").value;
+
+     
+      
+
+    </script>
+  
+</body>
+</html>

@@ -1,0 +1,37 @@
+.link1>a:hover{
+    font-size:1.5em;
+}
+
+.link2>a:hover{
+    background-color: pink;
+}
+
+.list1{
+    /* list-style-type: circle; */
+    /* list-style-type:square; */
+    list-style-image: url(../images/KakaoTalk_20251223_092727598.png);
+}
+
+.list2{
+    list-style-type: lower-roman;
+}
+
+table,tr,th,td{
+    border: 1px solid #ccc ;
+    padding:2px 10px;
+    border-spacing: 10px;
+    empty-cells: hide;
+    
+}
+
+/* table{
+    border-collapse: collapse;
+
+} */
+th{
+    background-color: rgb(184, 213, 140);
+    color: white;
+    border-color: whitesmoke;
+    height:30px;
+}
+

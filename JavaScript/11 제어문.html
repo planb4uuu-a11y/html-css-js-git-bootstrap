@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>제어문2</title>
+</head>
+<body>
+    <h2>선택문-switch</h2>
+    <p>선택문인 switch문은 변수에 저장된 값과 switch문에 있는 경우(case)의
+        값을 검사하여, 변수와 경우의 값에서 일치하는 값이 있을 때 그에 해당하는 실행문을 실행합니다.
+    </p>
+    <!-- <script>
+        var grade= prompt("성적을 입력하세요", "A-F사이의 문자로");
+        // switch(grade){
+        //     case'a':
+        //     case 'A' :alert("잘했어요!");
+        //     break;
+        //     case'b':
+        //     case 'B':alert("잘했어요!");
+        //     break;
+        //     case 'c':
+        //     case 'C':alert("잘했어요!");
+        //     break;
+        //     case 'd':
+        //     case 'D':alert("잘했어요!");
+        //     break;
+        //     case 'e':
+        //     case 'E':alert("잘했어요!");
+        //     break;
+        //     case 'f':
+        //     case 'F':alert("잘했어요!");
+        //     break;
+        //     default:alert("알수없는 학점입니다.");
+        // }
+    </script> -->
+        
+        <h2>숫자 맞추기 게임</h2>
+        <form>
+            숫자:
+            <input type="text" id="user" size="5">
+            <input type="button" value="확인" onclick="guess();">
+            추측횟수:
+            <input type="text" id="guesses" size="5">
+            힌트:
+            <input type="text" id="result" size="16">
+        </form>
+
+<!-- 
+        <script>
+            var answerNum = 77;
+
+            function guess(){
+                var number=parseInt(document.getElementById("user").value);
+                if (number==answerNum){
+                    result="정답입니다"
+                }
+                else if(number<answerNum){
+                    result="낮습니다."
+                }
+                else{
+                    result="높습니다."
+                }
+            }
+        </script> -->
+
+
+
+    <!-- <script>
+        var computerNumber = 67;
+        var nGuesses=0;
+        function guess() {
+            var result = "";
+            var number = parseInt(document.getElementById("user").value);
+            nGuesses++;
+
+            if(number == computerNumber) {
+                result = "성공입니다";
+                alert("정답입니다.다시시작하세요")
+                //초기화
+                computerNumber = Math.floor(Math.random()*100)+1;
+                nGuesses=0;
+                document.getElementById("result").value = "";
+                document.getElementById("guesses").value = "";
+                document.getElementById("user").value="";
+                result="";
+                guesse="";
+                user="";
+
+                return;
+            }else if(number<computerNumber) {
+                result = "낮습니다";
+            }else {result="높습니다"};
+
+            document.getElementById("result").value = result;
+            document.getElementById("guesses").value = nGuesses;
+            return true;
+        }
+    </script> -->
+<h2>반복문</h2>
+<p>지정된 조건이 참이면 반복 실행한다.</p>
+
+<!-- <script>
+  var i=0;
+  while (i<10){
+    document.write(i+"<br>");
+    i++;
+
+}  
+</script> -->
+
+<script>
+ var i=1;
+ while(i<=30){
+    
+    if (i%4==0 && i%6==0){
+       document.write(i,"<br>");
+       i++;               
+    }
+       
+ }
+</script>
+
+    
+</body>
+</html>
+
+
+

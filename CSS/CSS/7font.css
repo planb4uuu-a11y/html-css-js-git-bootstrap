@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Nanum+Brush+Script&family=Nanum+Pen+Script&display=swap');
+
+/* 색상 */
+.color>li {
+    margin-bottom: 10px;
+}
+
+.color>li:nth-child(1)>span {
+    background-color: yellow;
+    color: red;
+}
+
+.color>li:nth-child(2)>span {
+    background-color: #ffff00;
+    color: #ff0000;
+}
+
+.color>li:nth-child(3)>span {
+    background-color: rgb(255,255,0);
+    color: rgb(255,0,0);
+}
+
+.color>li:nth-child(4)>span {
+    background-color: rgba(255,255,0,0.5);
+}
+
+.color>li:nth-child(5)>span {
+    background-color: rgb(100%,100%,0%);
+}
+
+/* 폰트의 종류 */
+.font+p {
+   font-family: 휴먼매직체,고딕; 
+}
+
+/* p의 두번째 휴먼옛체 궁서체 */
+.font+p+p {
+    font-family: 휴먼 옛체, 궁서체, 명조, sans-serif;
+}
+
+.font+p+p+p {
+    font-family: "문체부 훈민정음체", serif;
+}
+
+.font+p+p+p+p {
+    font-family: 문체부 훈민정음체, serif;
+}
+
+/* 웹폰트 */
+.webfont>p:nth-child(1) {
+    font-family: "Nanum Pen Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.webfont>p:nth-child(2)>span {
+    font-family: "Nanum Pen Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* 폰트사이즈 */
+.parents {
+    font-size: 20px;
+    color: blue;
+}
+
+.parents>p {
+    font-size: 0.5em;
+}
+
+/* 폰트의 속성 */
+.attr>p:nth-child(1)>span {
+    border-bottom: 2px dotted red;
+    font-weight: 900;
+}
+
+.attr>p:nth-child(2)>span {
+    border-bottom: 2px dotted green;
+    font-style: italic;
+}
+
+.attr>p:nth-child(3)>span {
+    border-bottom: 2px dotted pink;
+    font-variant: small-caps;
+}
+
+.attr>p:nth-child(5) {
+    line-height: 3em;
+}
+
+.fontstyle {
+    font : italic 30px '나눔손글씨 붓',궁서,바탕체;
+}
