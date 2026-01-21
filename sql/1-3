@@ -1,0 +1,24 @@
+SELECT CURDATE(), CURTIME(), NOW();
+select curdate(), current_time(), current_timestamp(), current_user();
+SELECT SUM(gnp) FROM country;
+SELECT AVG(가격) FROM 상품;
+SELECT MIN(가격), MAX(가격) FROM 상품;
+SELECT COUNT(*) from 상품;
+
+select 
+	CountryCode,
+    min(name) as 대표도시
+from city
+group by CountryCode; 
+
+select min(Lifee) as ddl;
+SELECT
+  CountryCode,
+  District,
+  COUNT(*) AS 도시수
+FROM city
+
+GROUP BY CountryCode, District
+ORDER BY CountryCode, 도시수 DESC;
+
+select min(gnp);
